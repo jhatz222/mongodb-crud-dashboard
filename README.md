@@ -1,5 +1,7 @@
 # Animal Shelter CRUD Dashboard
 
+[![Python tests](https://github.com/jhatz222/mongodb-crud-dashboard/actions/workflows/tests.yml/badge.svg)](https://github.com/jhatz222/mongodb-crud-dashboard/actions/workflows/tests.yml)
+
 A Python and MongoDB portfolio project based on James (JJ) Hatzibiros's 2024 database coursework. The original submission included a Jupyter Dash notebook that read a local CSV and a separate Python CRUD module for MongoDB. This December 2026 portfolio edition uses those concepts in a standalone Dash application, with AI-assisted refactoring and additional tests.
 
 ## Features
@@ -42,7 +44,7 @@ The seed script upserts only the demonstration records by their synthetic IDs. D
 python -m unittest discover -s tests -v
 ```
 
-All 17 unit tests passed locally. The unit suite checks filtering, empty records, coordinate boundaries, selection, and all four CRUD operations. MongoDB calls are mocked: a running database is not needed for these tests. The CI workflow also attempts a Dash startup smoke test; check the Actions tab for actual execution results.
+**Verified:** All 17 unit tests passed locally and in GitHub Actions; dependency installation and a Dash startup smoke test also passed ([CI run](https://github.com/jhatz222/mongodb-crud-dashboard/actions/runs/52941707294)). The unit suite checks filtering, empty records, coordinate boundaries, selection, and all four CRUD operations. MongoDB calls are mocked: a running database is not needed for these tests. The CI workflow repeats those checks on pushes and pull requests.
 
 ## Structure
 
