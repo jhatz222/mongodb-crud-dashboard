@@ -2,7 +2,7 @@
 
 [![Python tests](https://github.com/jhatz222/mongodb-crud-dashboard/actions/workflows/tests.yml/badge.svg)](https://github.com/jhatz222/mongodb-crud-dashboard/actions/workflows/tests.yml)
 
-A Python and MongoDB portfolio project based on James (JJ) Hatzibiros's 2024 database coursework. The original submission included a Jupyter Dash notebook that read a local CSV and a separate Python CRUD module for MongoDB. This December 2026 portfolio edition uses those concepts in a standalone Dash application, with AI-assisted refactoring and additional tests.
+A Python and MongoDB application that demonstrates database access, interactive filtering, and data visualization. Originally developed as database coursework in 2024, the portfolio version combines the original notebook and CRUD concepts into a standalone Dash application with automated tests.
 
 ## Features
 
@@ -57,8 +57,8 @@ python -m unittest discover -s tests -v
 | [tests/](tests/) | Automated tests |
 | [data/sample_outcomes.csv](data/sample_outcomes.csv) | Fictional local sample data |
 
-## Portfolio review
+## Recent improvements
 
-The 2026 review replaces the original notebook-specific execution and machine-specific paths with a standalone app; adds environment-based database configuration, a synthetic demo dataset, unit tests, and clearer error handling; and keeps database connection configuration out of the source. The original academic submission is preserved separately.
+The December 2026 update provides a standalone application in place of notebook-specific execution, portable configuration, a synthetic demo dataset, unit tests, and clearer error handling. Database configuration is supplied through the environment rather than embedded in source code. The original academic submission is preserved separately. AI-assisted development tools were used during the portfolio revision.
 
 This is a learning project. The dashboard is a read-only demo; the mock tests do not establish integration with a live MongoDB database or production readiness.
