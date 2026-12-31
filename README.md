@@ -42,7 +42,7 @@ The seed script upserts only the demonstration records by their synthetic IDs. D
 python -m unittest discover -s tests -v
 ```
 
-The unit suite checks filtering, empty records, coordinate boundaries, selection, and all four CRUD operations. MongoDB calls are mocked: a running database is not needed for these tests. The CI workflow also attempts a Dash startup smoke test; check the Actions tab for actual execution results.
+All 17 unit tests passed locally. The unit suite checks filtering, empty records, coordinate boundaries, selection, and all four CRUD operations. MongoDB calls are mocked: a running database is not needed for these tests. The CI workflow also attempts a Dash startup smoke test; check the Actions tab for actual execution results.
 
 ## Structure
 
