@@ -1,0 +1,13 @@
+animal_id,name,animal_type,breed,outcome_type,location_lat,location_long
+DEMO001,Maple,Dog,Labrador Retriever,Adoption,30.2672,-97.7431
+DEMO002,Piper,Dog,German Shepherd,Transfer,30.2850,-97.7350
+DEMO003,Juniper,Cat,Domestic Shorthair,Adoption,30.2450,-97.7600
+DEMO004,River,Dog,Labrador Retriever,Return to Owner,30.2700,-97.7200
+DEMO005,Sage,Cat,Domestic Longhair,Adoption,30.2900,-97.7530
+DEMO006,Aspen,Dog,Border Collie,Adoption,30.2600,-97.7800
+DEMO007,Willow,Cat,Domestic Shorthair,Transfer,30.2400,-97.7300
+DEMO008,Cedar,Dog,Border Collie,Transfer,30.3100,-97.7580
+DEMO009,Olive,Cat,Domestic Shorthair,Adoption,30.2550,-97.7350
+DEMO010,Scout,Dog,Beagle,Adoption,30.2810,-97.7700
+DEMO011,Marigold,Cat,Domestic Longhair,Return to Owner,30.2750,-97.7300
+DEMO012,Finch,Dog,Beagle,Adoption,30.2600,-97.7450
