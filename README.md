@@ -59,6 +59,6 @@ python -m unittest discover -s tests -v
 
 ## Recent improvements
 
-The December 2026 update provides a standalone application in place of notebook-specific execution, portable configuration, a synthetic demo dataset, unit tests, and clearer error handling. Database configuration is supplied through the environment rather than embedded in source code. The original academic submission is preserved separately. AI-assisted development tools were used during the portfolio revision.
+The December 2026 update provides a standalone application in place of notebook-specific execution, portable configuration, a synthetic demo dataset, unit tests, and clearer error handling. Database configuration is supplied through the environment rather than embedded in source code.
 
 This is a learning project. The dashboard is a read-only demo; the mock tests do not establish integration with a live MongoDB database or production readiness.
