@@ -57,6 +57,6 @@ All 17 unit tests passed locally. The unit suite checks filtering, empty records
 
 ## Portfolio review
 
-The 2026 review replaces the original notebook-specific execution and machine-specific paths with a standalone app; adds environment-based database configuration, a synthetic demo dataset, unit tests, and clearer error handling; and removes hardcoded credentials. The original academic submission is preserved separately.
+The 2026 review replaces the original notebook-specific execution and machine-specific paths with a standalone app; adds environment-based database configuration, a synthetic demo dataset, unit tests, and clearer error handling; and keeps database connection configuration out of the source. The original academic submission is preserved separately.
 
 This is a learning project. The dashboard is a read-only demo; the mock tests do not establish integration with a live MongoDB database or production readiness.
